@@ -1,8 +1,35 @@
 {
-  "started_at": "2026-12-01T02:37:15-03:00",
-  "date": "2026-12-01",
+  "started_at": "2026-12-02T09:59:56-03:00",
+  "date": "2026-12-02",
   "mode": "LIVE",
-  "status": "SUCCESS_NO_POST_SCHEDULED",
-  "posts_processed": [],
-  "finished_at": "2026-12-01T02:37:15-03:00"
+  "status": "SUCCESS",
+  "posts_processed": [
+    {
+      "date": "2026-12-02",
+      "area": "Suporte",
+      "result": "published",
+      "status": "PUBLISHED",
+      "vacancy_ids": [
+        "DIGI-C70DC43F1DD6C984",
+        "DIGI-9C6F6FA561BE7953",
+        "DIGI-45EB91DFFBDA85B9",
+        "DIGI-A7E5AB973EB30756",
+        "DIGI-A438573C7ECCBC33",
+        "DIGI-C895DA94E4B9D20F",
+        "DIGI-C81370C403991791",
+        "DIGI-83624005B62F5BA9",
+        "DIGI-F2E3459025BC6CCA",
+        "DIGI-1757281C77C534AF",
+        "DIGI-5EEC1F9AB1702805",
+        "DIGI-B076EFB95A4DCE90",
+        "DIGI-BC35568531C3FFF3",
+        "DIGI-BA57959C9AAB6299",
+        "DIGI-77AE805BAC7BCD1A",
+        "DIGI-C1E491BCF01843C9",
+        "DIGI-30769C2CBBA18964",
+        "DIGI-E8FAF940DBAA7F42"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-02T10:01:39-03:00"
 }
