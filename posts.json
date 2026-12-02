@@ -40,11 +40,123 @@
     ],
     "qtd_vagas": 18,
     "texto": "A Digisystem abriu oportunidades para profissionais de Suporte.\n\nTecnico de Atendimento e Suporte de 1º Nivel — Brasília, DF → https://jobs.recrutei.com.br/digisystem/vacancy/119475-tecnico-de-atendimento-e-suporte-de-1o-nivel\nAnalista de Suporte PL — Brasília, DF → https://jobs.recrutei.com.br/digisystem/vacancy/160619-analista-de-suporte-pl\nAnalista de Sistemas /Suporte I — Fortaleza, CE → https://jobs.recrutei.com.br/digisystem/vacancy/161107-analista-de-sistemas-suporte-i\nAnalista de Sistemas /Suporte I — Fortaleza, CE → https://jobs.recrutei.com.br/digisystem/vacancy/161111-analista-de-sistemas-suporte-i\nAnalista de Suporte Pleno — Fortaleza, CE → https://jobs.recrutei.com.br/digisystem/vacancy/164364-analista-de-suporte-pleno\nAnalista de Suporte Pleno — Fortaleza, CE → https://jobs.recrutei.com.br/digisystem/vacancy/164368-analista-de-suporte-pleno\nAnalista de Suporte Pleno — Fortaleza, CE → https://jobs.recrutei.com.br/digisystem/vacancy/164375-analista-de-suporte-pleno\nTécnico de Suporte Júnior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166070-tecnico-de-suporte-junior\nTécnico de Suporte Júnior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166114-tecnico-de-suporte-junior\nTécnico de Suporte Júnior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166116-tecnico-de-suporte-junior\nAnalista de Suporte Computacional Júnior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166117-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Júnior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166406-analista-de-suporte-computacional-junior\nTécnico de Suporte Júnior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166407-tecnico-de-suporte-junior\nAnalista de Suporte Computacional Pleno — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166409-analista-de-suporte-computacional-pleno\nTécnico de Suporte Júnior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166410-tecnico-de-suporte-junior\nAnalista de Suporte Computacional Sênior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166415-analista-de-suporte-computacional-senior\nTécnico de Suporte Júnior — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166416-tecnico-de-suporte-junior\nGerente de Suporte Técnico de TI — Belém, PA → https://jobs.recrutei.com.br/digisystem/vacancy/166422-gerente-de-suporte-tecnico-de-ti\n\n#Vagas #Oportunidade #Emprego #Digier #Suporte #TI #Tecnologia\nCompartilhe com quem possa se interessar! 🙌",
-    "status": "PENDING_VALIDATION",
+    "status": "PUBLISHING",
     "publicado": false,
     "linkedin_post_urn": null,
-    "attempts": 0,
-    "last_error": null
+    "attempts": 1,
+    "last_error": null,
+    "last_verified_at": "2026-12-02T10:01:37-03:00",
+    "verification": {
+      "DIGI-C70DC43F1DD6C984": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T09:59:57-03:00"
+      },
+      "DIGI-9C6F6FA561BE7953": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:05-03:00"
+      },
+      "DIGI-45EB91DFFBDA85B9": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:12-03:00"
+      },
+      "DIGI-A7E5AB973EB30756": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:17-03:00"
+      },
+      "DIGI-A438573C7ECCBC33": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:22-03:00"
+      },
+      "DIGI-C895DA94E4B9D20F": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:27-03:00"
+      },
+      "DIGI-C81370C403991791": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:32-03:00"
+      },
+      "DIGI-83624005B62F5BA9": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:37-03:00"
+      },
+      "DIGI-F2E3459025BC6CCA": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:43-03:00"
+      },
+      "DIGI-1757281C77C534AF": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:48-03:00"
+      },
+      "DIGI-5EEC1F9AB1702805": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:53-03:00"
+      },
+      "DIGI-B076EFB95A4DCE90": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:00:58-03:00"
+      },
+      "DIGI-BC35568531C3FFF3": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:01:05-03:00"
+      },
+      "DIGI-BA57959C9AAB6299": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:01:10-03:00"
+      },
+      "DIGI-77AE805BAC7BCD1A": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:01:16-03:00"
+      },
+      "DIGI-C1E491BCF01843C9": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:01:21-03:00"
+      },
+      "DIGI-30769C2CBBA18964": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:01:26-03:00"
+      },
+      "DIGI-E8FAF940DBAA7F42": {
+        "status": "ACTIVE",
+        "reason": "Formulario acessivel e vinculado ao ID especifico da vaga, com campos de candidato",
+        "http_status": 200,
+        "last_verified_at": "2026-12-02T10:01:31-03:00"
+      }
+    },
+    "publish_started_at": "2026-12-02T10:01:37-03:00"
   },
   {
     "data": "2026-12-03",
