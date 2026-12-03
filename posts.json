@@ -185,9 +185,9 @@
     ],
     "qtd_vagas": 17,
     "texto": "Oportunidade para quem atua com suporte técnico e busca novos desafios na carreira.\n\nA Digisystem abriu vagas para a área de Suporte.\n\n📍 Belém, PA\n\nAnalista de Suporte Computacional Sênior → https://jobs.recrutei.com.br/digisystem/vacancy/166426-analista-de-suporte-computacional-senior\nAnalista de Suporte Computacional Pleno → https://jobs.recrutei.com.br/digisystem/vacancy/166428-analista-de-suporte-computacional-pleno\nAnalista de Suporte Computacional Júnior → https://jobs.recrutei.com.br/digisystem/vacancy/166429-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Júnior → https://jobs.recrutei.com.br/digisystem/vacancy/166434-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Pleno → https://jobs.recrutei.com.br/digisystem/vacancy/166435-analista-de-suporte-computacional-pleno\nAnalista de Suporte Computacional Sênior → https://jobs.recrutei.com.br/digisystem/vacancy/166436-analista-de-suporte-computacional-senior\nAnalista de Suporte Computacional Júnior → https://jobs.recrutei.com.br/digisystem/vacancy/166445-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Sênior → https://jobs.recrutei.com.br/digisystem/vacancy/166446-analista-de-suporte-computacional-senior\nAnalista de Suporte Computacional Pleno → https://jobs.recrutei.com.br/digisystem/vacancy/166447-analista-de-suporte-computacional-pleno\nAnalista de Suporte Computacional Júnior → https://jobs.recrutei.com.br/digisystem/vacancy/166448-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Pleno → https://jobs.recrutei.com.br/digisystem/vacancy/166453-analista-de-suporte-computacional-pleno\nAnalista de Suporte Computacional Pleno → https://jobs.recrutei.com.br/digisystem/vacancy/166456-analista-de-suporte-computacional-pleno\nAnalista de Suporte Computacional Júnior → https://jobs.recrutei.com.br/digisystem/vacancy/166457-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Júnior → https://jobs.recrutei.com.br/digisystem/vacancy/166460-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Júnior → https://jobs.recrutei.com.br/digisystem/vacancy/166462-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Pleno → https://jobs.recrutei.com.br/digisystem/vacancy/166463-analista-de-suporte-computacional-pleno\nAnalista de Suporte Computacional Pleno → https://jobs.recrutei.com.br/digisystem/vacancy/166464-analista-de-suporte-computacional-pleno\n\nConfira mais oportunidades no portal geral: https://jobs.recrutei.com.br/digisystem\n\n#Vagas #Oportunidade #Emprego #Digier #Suporte #TI\nCompartilhe com quem possa se interessar! 🙌",
-    "status": "PUBLISHING",
-    "publicado": false,
-    "linkedin_post_urn": null,
+    "status": "PUBLISHED",
+    "publicado": true,
+    "linkedin_post_urn": "urn:li:share:7534302689401364481",
     "attempts": 1,
     "last_error": null,
     "last_verified_at": "2026-12-03T14:08:55-03:00",
@@ -306,7 +306,10 @@
       "DIGI-F467B58729455068"
     ],
     "content_updated_at": "2026-12-03T14:09:00-03:00",
-    "publish_started_at": "2026-12-03T14:09:00-03:00"
+    "publish_started_at": "2026-12-03T14:09:00-03:00",
+    "published_at": "2026-12-03T14:09:02-03:00",
+    "linkedin_http_status": 201,
+    "updated_at": "2026-12-03T14:09:02-03:00"
   },
   {
     "data": "2026-12-04",
