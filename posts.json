@@ -332,9 +332,9 @@
     ],
     "qtd_vagas": 14,
     "texto": "Oportunidade para quem atua com suporte técnico e quer novos desafios.\n\nA Digisystem abriu vagas para a área de Suporte.\n\n📍 Diversas localidades\n\n🔹 Oportunidades disponíveis:\nAnalista de Suporte Computacional Pleno (Belém, PA) → https://jobs.recrutei.com.br/digisystem/vacancy/166470-analista-de-suporte-computacional-pleno\nAnalista de Suporte Computacional Pleno (Belém, PA) → https://jobs.recrutei.com.br/digisystem/vacancy/166479-analista-de-suporte-computacional-pleno\nAnalista de Suporte Computacional Júnior (Belém, PA) → https://jobs.recrutei.com.br/digisystem/vacancy/166480-analista-de-suporte-computacional-junior\nAnalista de Suporte Computacional Pleno (Belém, PA) → https://jobs.recrutei.com.br/digisystem/vacancy/166483-analista-de-suporte-computacional-pleno\nTécnico de Suporte Júnior (Belém, PA) → https://jobs.recrutei.com.br/digisystem/vacancy/166820-tecnico-de-suporte-junior\nTECNICO TELESSUPORTE N1 (São Paulo, SP) → https://jobs.recrutei.com.br/digisystem/vacancy/166823-tecnico-telessuporte-n1\nTecnico de Atendimento e Suporte de 1º Nivel (Brasília, DF) → https://jobs.recrutei.com.br/digisystem/vacancy/167741-tecnico-de-atendimento-e-suporte-de-1o-nivel\nTécnico de Atendimento e Suporte Nível 1 (Itapira, SP) → https://jobs.recrutei.com.br/digisystem/vacancy/167744-tecnico-de-atendimento-e-suporte-nivel-1\nTecnico de Atendimento e Suporte de 1º Nivel (Brasília, DF) → https://jobs.recrutei.com.br/digisystem/vacancy/167745-tecnico-de-atendimento-e-suporte-de-1o-nivel\nTecnico de Atendimento e Suporte de 1º Nivel (Brasília, DF) → https://jobs.recrutei.com.br/digisystem/vacancy/167746-tecnico-de-atendimento-e-suporte-de-1o-nivel\nEngenheiro de Suporte Técnico Senior (São Paulo, SP) → https://jobs.recrutei.com.br/digisystem/vacancy/156458-engenheiro-de-suporte-tecnico-senior\nEngenheiro de Suporte Técnico Senior (Rio de Janeiro, RJ) → https://jobs.recrutei.com.br/digisystem/vacancy/156461-engenheiro-de-suporte-tecnico-senior\nTécnico de Suporte N1 (São Paulo, SP) → https://jobs.recrutei.com.br/digisystem/vacancy/165655-tecnico-de-suporte-n1\nAnalista de Suporte N2 (São Paulo, SP) → https://jobs.recrutei.com.br/digisystem/vacancy/166138-analista-de-suporte-n2\n\nConfira mais detalhes no portal geral: https://jobs.recrutei.com.br/digisystem\n\n#Vagas #Oportunidade #Emprego #Digier #Suporte #TI\nCompartilhe com quem possa se interessar! 🙌",
-    "status": "PUBLISHING",
-    "publicado": false,
-    "linkedin_post_urn": null,
+    "status": "PUBLISHED",
+    "publicado": true,
+    "linkedin_post_urn": "urn:li:share:7534744839192535040",
     "attempts": 1,
     "last_error": null,
     "last_verified_at": "2026-12-04T19:25:53-03:00",
@@ -442,7 +442,10 @@
       "DIGI-CFD2E8C79A2EC0B2"
     ],
     "content_updated_at": "2026-12-04T19:25:56-03:00",
-    "publish_started_at": "2026-12-04T19:25:56-03:00"
+    "publish_started_at": "2026-12-04T19:25:56-03:00",
+    "published_at": "2026-12-04T19:25:58-03:00",
+    "linkedin_http_status": 201,
+    "updated_at": "2026-12-04T19:25:58-03:00"
   },
   {
     "data": "2026-12-07",

@@ -1,34 +1,31 @@
 {
-  "started_at": "2026-12-03T14:07:13-03:00",
-  "date": "2026-12-03",
+  "started_at": "2026-12-04T19:24:29-03:00",
+  "date": "2026-12-04",
   "mode": "LIVE",
   "status": "SUCCESS",
   "posts_processed": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "area": "Suporte",
       "result": "published",
       "status": "PUBLISHED",
       "vacancy_ids": [
-        "DIGI-04A20CAB2A71BB0C",
-        "DIGI-9843D7CA987E340D",
-        "DIGI-539F8885273FEE2A",
-        "DIGI-777A61DF93D77871",
-        "DIGI-D2B265D18966F55E",
-        "DIGI-E8A927A9C9E6D633",
-        "DIGI-ED7173C3A6401407",
-        "DIGI-7D3DEEA646D1205D",
-        "DIGI-8C91D2BB0975617E",
-        "DIGI-6027537E6C50BA38",
-        "DIGI-0EE76B11373B829F",
-        "DIGI-B9284FD0FF1BF655",
-        "DIGI-123053996CE9319A",
-        "DIGI-C817D784AFC6659A",
-        "DIGI-ED2B7AD4A03D85BE",
-        "DIGI-EB24DFD7A34D780C",
-        "DIGI-F36C75932DD46821"
+        "DIGI-CCC4517E03E2FD64",
+        "DIGI-55E9D3E5F12C34D1",
+        "DIGI-86650C1946E1F14C",
+        "DIGI-8F2FD5CCC57CC7D5",
+        "DIGI-741B0269ECAE33D5",
+        "DIGI-030783A5D4A7EB0A",
+        "DIGI-5114F5E3102C79AD",
+        "DIGI-DEACAB7CEE82768F",
+        "DIGI-5EBAC5A7032E792C",
+        "DIGI-87924EAC3950E14F",
+        "DIGI-A6BA355CD03E9CD7",
+        "DIGI-3FCFA32C21451CF8",
+        "DIGI-A4DAEF40FC7F1544",
+        "DIGI-A558320012FB516F"
       ]
     }
   ],
-  "finished_at": "2026-12-03T14:09:02-03:00"
+  "finished_at": "2026-12-04T19:25:58-03:00"
 }
